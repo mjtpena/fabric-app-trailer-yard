@@ -1,0 +1,79 @@
+1
+00:00:03,205 --> 00:00:06,441
+Snow settles on every trailer roof in this winter
+
+2
+00:00:06,441 --> 00:00:09,875
+yard, proportional to the hours since it last moved.
+
+3
+00:00:10,325 --> 00:00:13,767
+At a glance, you see which loads have gone stale, which
+
+4
+00:00:13,767 --> 00:00:17,835
+reefers are burning diesel, and where the jockey is driving next.
+
+5
+00:00:18,889 --> 00:00:22,553
+Switch to the Blocked lens to expose two-deep lanes where
+
+6
+00:00:22,553 --> 00:00:26,089
+an empty trailer is trapping a load that leaves sooner.
+
+7
+00:00:26,539 --> 00:00:30,477
+The yard pulse panel ranks the five things that matter right
+
+8
+00:00:30,477 --> 00:00:35,859
+now: unplugged reefers, dwell billing, queued moves, blocked lanes, and occupancy.
+
+9
+00:00:36,665 --> 00:00:39,920
+At the Gatehouse, checking in a refrigerated load
+
+10
+00:00:39,920 --> 00:00:43,375
+automatically suggests an open shore-power plug bay.
+
+11
+00:00:43,825 --> 00:00:47,404
+If every plug is full, the app still assigns the best
+
+12
+00:00:47,404 --> 00:00:51,455
+spot and flags the trailer unplugged so the crew catches it.
+
+13
+00:00:52,264 --> 00:00:56,508
+On the Jockey run screen, moves are ordered by priority, blocker
+
+14
+00:00:56,508 --> 00:01:00,554
+precedence, and a 2-opt route that cuts empty driving metres.
+
+15
+00:01:01,004 --> 00:01:06,055
+Notice the front blocker is scheduled ahead of the trapped outbound trailer,
+
+16
+00:01:06,055 --> 00:01:09,844
+and one tap marks the move done and sweeps the roof snow.
+
+17
+00:01:10,645 --> 00:01:14,794
+Dwell bill starts charging only after 48 free hours
+
+18
+00:01:14,794 --> 00:01:18,455
+for loaded trailers and 72 hours for empties.
+
+19
+00:01:18,905 --> 00:01:21,571
+Built with Fabric Apps, Trailer Yard turns a
+
+20
+00:01:21,571 --> 00:01:25,145
+hundred-trailer winter lot into one live operational board.
